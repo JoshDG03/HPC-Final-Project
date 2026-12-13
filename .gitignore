@@ -217,6 +217,17 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Local project inputs and generated evidence
+/data/raw/
+/artifacts/
+/.work/
+/build/
+/runs/
+/evidence/
+/dist/
+/pytest-cache-files-*/
+*.ptx
 __marimo__/
 
 # Streamlit
